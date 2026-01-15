@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cat:*)",
+      "Bash(curl:*)",
+      "Bash(dir:*)",
+      "Bash(findstr:*)",
+      "Bash(cd:*)",
+      "Bash(timeout:*)",
+      "Bash(node -e:*)",
+      "Bash(sqlite3:*)"
+    ]
+  }
+}

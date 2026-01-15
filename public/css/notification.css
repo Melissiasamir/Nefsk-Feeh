@@ -1,0 +1,29 @@
+/* Notification Styles */
+
+.notification {
+    position: fixed;
+    bottom: var(--spacing-5);
+    right: var(--spacing-5);
+    padding: var(--spacing-4) var(--spacing-5);
+    border-radius: var(--radius-md);
+    color: var(--color-text-light);
+    font-weight: var(--font-weight-bold);
+    z-index: 10000;
+    box-shadow: var(--shadow-lg);
+}
+
+.notification.success {
+    background: var(--color-success);
+}
+
+.notification.error {
+    background: var(--color-error);
+}
+
+.notification.info {
+    background: var(--color-info);
+}
+
+.notification.hidden {
+    display: none;
+}
